@@ -1,0 +1,11 @@
+#Declaração de variáveis e Atribuição de valores
+cadeia nome <- "Jaja"
+caracter sexo <- 'F'
+cadeia estadoCivil <- "VIUVA" 
+
+
+#Verificar se A + B é menor C 
+se sexo == 'F' e estadoCivil == "CASADA":
+    escrever("Mulher e Casada")
+senão:
+    escrever("Não é Mulher ou não é Casada")

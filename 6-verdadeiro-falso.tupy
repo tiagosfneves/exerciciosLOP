@@ -1,0 +1,9 @@
+logico a <- verdadeiro
+logico b <- falso
+
+se a == verdadeiro e b == verdadeiro:
+    escrever("São verdadeiros")
+senao se a == falso e b == falso:
+    escrever("São falsos")
+senao:
+    escrever("São divergentes")

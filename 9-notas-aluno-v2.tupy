@@ -1,0 +1,13 @@
+# Desafio Pseudocódigo 9 - Classificação de nota
+
+real nota
+ler(nota)
+
+se nota < 0.0 ou nota > 10.0:
+    escrever("Nota inválida. Digite um valor entre 0 e 10.")
+senao se nota >= 7.0:
+    escrever("Aprovado")
+senao se nota < 5.0:
+    escrever("Reprovado")
+senao:
+    escrever("Recuperação")

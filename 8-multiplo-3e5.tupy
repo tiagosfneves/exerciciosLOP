@@ -1,0 +1,9 @@
+#algoritmo "multiplo_3_5"
+
+inteiro numero
+ler(numero)
+
+se numero mod 3 = 0 e numero mod 5 = 0:
+    escrever("É múltiplo de 3 e 5")
+senao:
+    escrever("Não é múltiplo de 3 e 5")

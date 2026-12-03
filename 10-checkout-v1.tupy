@@ -1,0 +1,11 @@
+real valorCompra <- 80.0 #Alterar valor para mudar o desconto
+real desconto
+real valorFinal
+
+se valorCompra > 100.0 :
+    desconto <- valorCompra * 0.10
+senão :
+    desconto <- valorCompra * 0.05
+
+valorFinal <- valorCompra - desconto
+escrever("Valor final: R$ " + valorFinal)

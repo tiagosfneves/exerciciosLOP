@@ -1,0 +1,11 @@
+#Entrada
+inteiro infoUsuario
+ler (infoUsuario)
+inteiro resultado <- infoUsuario mod 2
+
+se resultado != 0:
+    resultado <- infoUsuario + 8
+    escrever("O número " + infoUsuario + " é impar e soma com 8: " + resultado)
+senao:
+    resultado <- infoUsuario + 5
+    escrever("O número " + infoUsuario + " é par e soma com 5: " + resultado)
